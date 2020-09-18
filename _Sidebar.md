@@ -1,4 +1,7 @@
-# Home
-# scope-validator
-# Documentation
-* scope-validator
+**[[Home]]**
+
+[[scope-validator]]
+
+**Documentation**
+
+* [[scope-validator|Documentation: scope-validator]]
